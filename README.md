@@ -2,6 +2,13 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.5.
 
+
+## Project Purpose
+
+The purpose of this application is to provide a simple and secure note-taking experience.  
+It allows users to sign in using **Google OAuth** and manage their personal notes organized by **categories**.  
+Each user can create, edit, and delete their own notes while keeping them private and synced through their Google account.
+
 ## Development server
 
 To start a local development server, run:
