@@ -3,10 +3,18 @@ import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
+import {Navbar} from './components/shared/navbar/navbar';
+import {Footer} from './components/shared/footer/footer';
+import {Home} from './components/home/home';
+import { Auth } from './components/auth/auth';
 
 @NgModule({
   declarations: [
-    App
+    App,
+    Navbar,
+    Footer,
+    Home,
+    Auth
   ],
   imports: [
     BrowserModule,
