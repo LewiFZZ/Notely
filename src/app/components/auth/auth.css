@@ -1,0 +1,42 @@
+.google-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+    background-color: #ffffff;
+    border: 1px solid #dfdfdf;
+    border-radius: 4px;
+    color: #333333;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform .15s ease, box-shadow .15s ease;
+    transform-origin: center;
+    will-change: transform;
+}
+
+.google-btn:hover {
+  transform: scale(1.06);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.10);
+}
+
+.google-btn img {
+    width: 30px;
+    margin-right: 10px;
+}
+
+.google-btn:hover {
+    background-color: #f1f1f1;
+}
+
+/* smooth scale effect for the card */
+.interactive-card {
+  transition: transform .18s ease, box-shadow .18s ease;
+  transform-origin: center;
+  will-change: transform;
+}
+.interactive-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 36px rgba(0,0,0,0.12);
+}
+
+

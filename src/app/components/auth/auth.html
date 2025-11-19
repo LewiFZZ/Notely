@@ -1,1 +1,18 @@
-<p>auth works!</p>
+<div class="d-flex align-items-center justify-content-center min-vh-100 bg-light">
+  <div class="card interactive-card rounded-4 shadow-sm p-4" style="max-width:420px; width:100%;">
+    <div class="card-body text-center">
+      <h1 class="h4 mb-2">Welcome to Notely</h1>
+      <p class="mb-1 text-muted">The new minimalistic notetaking app!</p>
+      <p class="mb-3 text-muted">To start using it, please login / sign-in with Google.</p>
+
+      <button (click)="onGoogleSignIn()"
+              class="google-btn d-flex align-items-center justify-content-center gap-2 w-100 rounded-pill py-2"
+              aria-label="Sign in with Google">
+        <img src="https://img.icons8.com/color/48/000000/google-logo.png" alt="Google Logo">
+        <span>Sign in with Google</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+
